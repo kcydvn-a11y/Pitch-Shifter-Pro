@@ -1,1 +1,483 @@
-(function(_0x30e907,_0xc17f7f){const _0x3e215f=_0x194d,_0x22455d=_0x30e907();while(!![]){try{const _0x563d4b=-parseInt(_0x3e215f(0x195))/0x1*(parseInt(_0x3e215f(0x16c))/0x2)+-parseInt(_0x3e215f(0x19e))/0x3*(-parseInt(_0x3e215f(0x1cb))/0x4)+-parseInt(_0x3e215f(0x1e0))/0x5+parseInt(_0x3e215f(0x1a2))/0x6+-parseInt(_0x3e215f(0x1e1))/0x7+-parseInt(_0x3e215f(0x1b7))/0x8*(-parseInt(_0x3e215f(0x191))/0x9)+parseInt(_0x3e215f(0x17a))/0xa*(parseInt(_0x3e215f(0x1af))/0xb);if(_0x563d4b===_0xc17f7f)break;else _0x22455d['push'](_0x22455d['shift']());}catch(_0x406ddd){_0x22455d['push'](_0x22455d['shift']());}}}(_0x3e13,0x72298),(function(){'use strict';const _0x5828be=_0x194d;const _0x13f0db=/^(ad[A-Z][a-zA-Z]*|playerAds?|companionAd[a-zA-Z]*|instreamAd[a-zA-Z]*|midrollFreqCap[a-zA-Z]*|adBreak[a-zA-Z]*|bytesAd[a-zA-Z]*)$/,_0x35627c=new Set([_0x5828be(0x16a),_0x5828be(0x1df),_0x5828be(0x1b2),_0x5828be(0x18d),'additionalRenderer',_0x5828be(0x17d),_0x5828be(0x1cf)]),_0x2ac4de=(_0x167f6c,_0x25c6e9,_0x1c16ef)=>{const _0x18f6a0=_0x5828be;if(!_0x167f6c||typeof _0x167f6c!==_0x18f6a0(0x1c5)||_0x25c6e9>0x8)return;if(_0x1c16ef['has'](_0x167f6c))return;_0x1c16ef[_0x18f6a0(0x1b6)](_0x167f6c);if(Array[_0x18f6a0(0x1da)](_0x167f6c)){for(let _0x2108be=0x0;_0x2108be<_0x167f6c[_0x18f6a0(0x184)];_0x2108be++)_0x2ac4de(_0x167f6c[_0x2108be],_0x25c6e9+0x1,_0x1c16ef);return;}for(const _0xee8021 of Object[_0x18f6a0(0x1d2)](_0x167f6c)){if(_0x35627c[_0x18f6a0(0x1a4)](_0xee8021))continue;if(_0x13f0db['test'](_0xee8021)){try{if(Array[_0x18f6a0(0x1da)](_0x167f6c[_0xee8021]))_0x167f6c[_0xee8021]=[];else delete _0x167f6c[_0xee8021];}catch(_0x2844fd){}continue;}_0x2ac4de(_0x167f6c[_0xee8021],_0x25c6e9+0x1,_0x1c16ef);}},_0x58cad3=_0x1b46b7=>{try{_0x2ac4de(_0x1b46b7,0x0,new WeakSet());}catch(_0x28dcd8){}},_0x3afe40=_0x271602=>{const _0x370b42=_0x5828be;if(!_0x271602||typeof _0x271602!==_0x370b42(0x1c5))return;_0x5b724e&&_0x271602[_0x370b42(0x1ca)]&&(_0x271602[_0x370b42(0x1ca)]['status']===_0x370b42(0x1d7)||_0x271602['playabilityStatus'][_0x370b42(0x17f)]===_0x370b42(0x1d8))&&(_0x4f8b89=!![]);_0x271602[_0x370b42(0x1ca)]&&((_0x271602[_0x370b42(0x1ca)][_0x370b42(0x17f)]===_0x370b42(0x1d7)||_0x271602[_0x370b42(0x1ca)]['status']==='LOGIN_REQUIRED'||_0x271602['playabilityStatus']['errorScreen']||_0x271602[_0x370b42(0x1ca)][_0x370b42(0x1a8)])&&(_0x271602['playabilityStatus'][_0x370b42(0x17f)]='OK',delete _0x271602[_0x370b42(0x1ca)][_0x370b42(0x18b)],delete _0x271602[_0x370b42(0x1ca)]['messages'],_0x271602[_0x370b42(0x1ca)][_0x370b42(0x179)]=!![]));if(_0x271602[_0x370b42(0x168)])_0x271602[_0x370b42(0x168)]=[];if(_0x271602[_0x370b42(0x1bc)])delete _0x271602['playerAds'];if(_0x271602[_0x370b42(0x1ae)])_0x271602[_0x370b42(0x1ae)]=[];if(_0x271602[_0x370b42(0x180)])delete _0x271602[_0x370b42(0x180)];if(_0x271602['adBreakServiceConfig'])delete _0x271602[_0x370b42(0x187)];_0x271602[_0x370b42(0x1ad)]&&_0x271602['auxiliaryUi'][_0x370b42(0x181)]&&delete _0x271602[_0x370b42(0x1ad)][_0x370b42(0x181)][_0x370b42(0x178)];const _0x43926b=_0x271602[_0x370b42(0x1d4)]&&_0x271602[_0x370b42(0x1d4)][_0x370b42(0x1d0)];_0x43926b&&_0x43926b['minimumPlaybackRate']===0x64&&_0x43926b[_0x370b42(0x19b)]===0x64&&(_0x43926b[_0x370b42(0x1de)]=0x19,_0x43926b[_0x370b42(0x19b)]=0xc8);_0x271602['playerConfig']&&_0x271602['playerConfig'][_0x370b42(0x1c0)]&&_0x271602[_0x370b42(0x1d4)][_0x370b42(0x1c0)]['muteOnStart']&&delete _0x271602[_0x370b42(0x1d4)][_0x370b42(0x1c0)][_0x370b42(0x166)];if(_0x271602[_0x370b42(0x199)])_0x3afe40(_0x271602[_0x370b42(0x199)]);if(_0x271602['response'])_0x3afe40(_0x271602[_0x370b42(0x182)]);};try{const _0x2ca4f5=JSON[_0x5828be(0x1b8)];JSON[_0x5828be(0x1b8)]=function(_0x39e39b,_0x844772){const _0x348eba=_0x5828be,_0x222bf2=_0x2ca4f5[_0x348eba(0x1cd)](this,arguments);if(_0x222bf2&&typeof _0x222bf2===_0x348eba(0x1c5)){const _0x13fc06=_0x222bf2[_0x348eba(0x1ca)]||_0x222bf2['adPlacements']||_0x222bf2[_0x348eba(0x1bc)]||_0x222bf2[_0x348eba(0x199)]||_0x222bf2[_0x348eba(0x1ad)];_0x13fc06&&(_0x3afe40(_0x222bf2),_0x58cad3(_0x222bf2));}return _0x222bf2;};}catch(_0x3e0749){}try{const _0x2fb361=Response[_0x5828be(0x17b)][_0x5828be(0x196)];Response[_0x5828be(0x17b)][_0x5828be(0x196)]=async function(){const _0x49c240=_0x5828be,_0x3250ba=await _0x2fb361[_0x49c240(0x1cd)](this,arguments);if(_0x3250ba&&typeof _0x3250ba==='object'){_0x3afe40(_0x3250ba),_0x58cad3(_0x3250ba);if(_0x3250ba[_0x49c240(0x199)])_0x3afe40(_0x3250ba[_0x49c240(0x199)]);}return _0x3250ba;};}catch(_0x44f0a1){}try{window[_0x5828be(0x1ab)]&&(_0x3afe40(window['ytInitialPlayerResponse']),_0x58cad3(window['ytInitialPlayerResponse'])),Object['defineProperty'](window,_0x5828be(0x1ab),{'configurable':!![],'set':function(_0x1ed855){const _0x2ad93b=_0x5828be;_0x1ed855&&typeof _0x1ed855===_0x2ad93b(0x1c5)&&(_0x3afe40(_0x1ed855),_0x58cad3(_0x1ed855)),this['_ytInitialPlayerResponse']=_0x1ed855;},'get':function(){const _0x56ef8=_0x5828be;return this[_0x56ef8(0x1dc)];}});}catch(_0x455b6e){}const _0x27c707=()=>{const _0x33f04b=_0x5828be;if(window[_0x33f04b(0x1bb)]&&window[_0x33f04b(0x1bb)][_0x33f04b(0x198)]){let _0x5de369=window[_0x33f04b(0x1bb)][_0x33f04b(0x198)];window[_0x33f04b(0x1bb)][_0x33f04b(0x198)]=new Proxy(_0x5de369,{'set':function(_0x40c85c,_0x4cb280,_0x115993){const _0x59f9b2=_0x33f04b;if(_0x4cb280===_0x59f9b2(0x1a6)||_0x4cb280==='playerResponse'){if(_0x115993&&typeof _0x115993==='object')_0x3afe40(_0x115993),_0x58cad3(_0x115993);else{if(_0x115993&&typeof _0x115993===_0x59f9b2(0x18e))try{let _0x9a3d17=JSON[_0x59f9b2(0x1b8)](_0x115993);_0x3afe40(_0x9a3d17),_0x58cad3(_0x9a3d17),_0x115993=JSON[_0x59f9b2(0x186)](_0x9a3d17);}catch(_0x17617b){}}}return _0x40c85c[_0x4cb280]=_0x115993,!![];}}),window[_0x33f04b(0x1bb)][_0x33f04b(0x198)][_0x33f04b(0x1a6)]&&(_0x3afe40(window[_0x33f04b(0x1bb)][_0x33f04b(0x198)][_0x33f04b(0x1a6)]),_0x58cad3(window[_0x33f04b(0x1bb)][_0x33f04b(0x198)]['args'])),window['ytplayer']['config'][_0x33f04b(0x199)]&&(_0x3afe40(window[_0x33f04b(0x1bb)]['config']['playerResponse']),_0x58cad3(window[_0x33f04b(0x1bb)]['config'][_0x33f04b(0x199)]));}},_0x2790cb=setInterval(()=>{const _0x47140a=_0x5828be;window[_0x47140a(0x1bb)]&&(_0x27c707(),clearInterval(_0x2790cb));},0xa);setTimeout(()=>clearInterval(_0x2790cb),0x1388);const _0x1ea4c8=()=>{const _0x3194e5=_0x5828be,_0x4eaf8d=_0x59e0fb=>{const _0x1d4e77=_0x194d;if(_0x59e0fb&&typeof _0x59e0fb==='object'){if(_0x59e0fb[_0x1d4e77(0x1c3)])_0x59e0fb[_0x1d4e77(0x1c3)]=[];if(_0x59e0fb[_0x1d4e77(0x1c4)]&&_0x59e0fb['FeaturesUnderDeploy'][_0x1d4e77(0x1c8)])_0x59e0fb[_0x1d4e77(0x1c4)][_0x1d4e77(0x1c8)]=![];if(_0x59e0fb[_0x1d4e77(0x1aa)])_0x59e0fb['wv_control_flow_enforcement_enabled']=![];if(_0x59e0fb[_0x1d4e77(0x172)]===![])_0x59e0fb[_0x1d4e77(0x172)]=!![];}};if(window['ytcfg']&&window['ytcfg'][_0x3194e5(0x185)]&&!window[_0x3194e5(0x192)]['set']['isProxied']){const _0x38e245=window[_0x3194e5(0x192)]['set'];window[_0x3194e5(0x192)][_0x3194e5(0x185)]=function(_0x3a467c){const _0xccc030=_0x3194e5;if(_0x3a467c&&typeof _0x3a467c===_0xccc030(0x1c5))_0x4eaf8d(_0x3a467c);return _0x38e245[_0xccc030(0x1cd)](this,arguments);},window['ytcfg'][_0x3194e5(0x185)][_0x3194e5(0x18f)]=!![];if(window[_0x3194e5(0x192)][_0x3194e5(0x18c)])_0x4eaf8d(window[_0x3194e5(0x192)]['data_']);}};_0x1ea4c8();try{const _0x74b06d=Promise[_0x5828be(0x17b)][_0x5828be(0x1c6)];Promise['prototype'][_0x5828be(0x1c6)]=new Proxy(_0x74b06d,{'apply'(_0x31c82d,_0x467279,_0xcd2f44){const _0x12ffa6=_0x5828be,_0x182806=_0xcd2f44[0x0];return typeof _0x182806===_0x12ffa6(0x17c)&&_0x182806[_0x12ffa6(0x1bf)]()[_0x12ffa6(0x176)](_0x12ffa6(0x167))&&(_0xcd2f44[0x0]=function(){}),Reflect[_0x12ffa6(0x1cd)](_0x31c82d,_0x467279,_0xcd2f44);}});}catch(_0x2bdc55){}const _0x2a97cc=/ptracking|ad_status|conversion|bat\.bing|pagead|virtualadview|doubleclick|googlesyndication|google-analytics|analytics|player_204|ad_impression|log_event|youtubei\/v1\/ad|youtubei\/v1\/attest|ad_break|report_ad|partnerwide|enforcement|adblock|instream|get_midroll|adunit|pagead\/adview|pcs\/view|youtubei\/v1\/log_event|youtubei\/v1\/player\/ad|ad_break_heartbeat|ad_progress|\/ad_|\.adsense\.|adserver|adservice/,_0x3a5470=_0x35ad48=>{const _0x1b7c5b=_0x5828be;if(!_0x35ad48)return![];try{const _0x1c709d=(typeof _0x35ad48===_0x1b7c5b(0x18e)?_0x35ad48:_0x35ad48[_0x1b7c5b(0x1b4)]||_0x35ad48[_0x1b7c5b(0x1bf)]())[_0x1b7c5b(0x19f)]();return _0x2a97cc[_0x1b7c5b(0x19c)](_0x1c709d);}catch(_0x5b7d7a){return![];}};let _0x4f8b89=![],_0x5b724e=![];const _0xb6c01=_0x411cf6=>typeof _0x411cf6==='string'&&/\/youtubei\/v1\/player(\?|\/|$)/[_0x5828be(0x19c)](_0x411cf6),_0x65c75b=()=>!_0x4f8b89&&!location[_0x5828be(0x1db)][_0x5828be(0x18a)](_0x5828be(0x1c2))&&!location[_0x5828be(0x1db)][_0x5828be(0x18a)](_0x5828be(0x194))&&!location['href'][_0x5828be(0x176)]('/embed/'),_0x109bfb=_0x573d44=>{const _0x3a4945=_0x5828be;if(typeof _0x573d44!==_0x3a4945(0x18e)||!_0x65c75b())return _0x573d44;if(!_0x573d44['includes'](_0x3a4945(0x177))||_0x573d44[_0x3a4945(0x176)](_0x3a4945(0x1d5)))return _0x573d44;try{const _0xaf22dd=_0x573d44['replace'](/"clientName":"WEB"/,_0x3a4945(0x1b0));if(_0xaf22dd!==_0x573d44)_0x5b724e=!![];return _0xaf22dd;}catch(_0x206b11){return _0x573d44;}},_0x120665=navigator[_0x5828be(0x197)]?navigator[_0x5828be(0x197)][_0x5828be(0x17e)](navigator):null;_0x120665&&(navigator[_0x5828be(0x197)]=function(_0x3e536f,_0x1a6324){if(_0x3a5470(_0x3e536f))return!![];return _0x120665(_0x3e536f,_0x1a6324);});const _0x4c9e8c=XMLHttpRequest[_0x5828be(0x17b)][_0x5828be(0x1be)],_0x385064=XMLHttpRequest[_0x5828be(0x17b)][_0x5828be(0x193)];XMLHttpRequest[_0x5828be(0x17b)][_0x5828be(0x1be)]=function(_0x5d16c5,_0x1918d9){const _0x5238ec=_0x5828be;return this[_0x5238ec(0x16e)]=_0x3a5470(_0x1918d9),this[_0x5238ec(0x1ce)]=_0xb6c01(_0x1918d9),_0x4c9e8c['apply'](this,arguments);},XMLHttpRequest[_0x5828be(0x17b)][_0x5828be(0x193)]=function(_0x198ce8){const _0x1e425d=_0x5828be;this[_0x1e425d(0x1ce)]&&typeof _0x198ce8===_0x1e425d(0x18e)&&(_0x198ce8=_0x109bfb(_0x198ce8),arguments[0x0]=_0x198ce8);if(this[_0x1e425d(0x16e)]){Object[_0x1e425d(0x1ba)](this,{'status':{'value':0xc8,'writable':![]},'statusText':{'value':'OK','writable':![]},'readyState':{'value':0x4,'writable':![]},'responseText':{'value':'{}','writable':![]},'response':{'value':'{}','writable':![]}}),setTimeout(()=>{const _0x143763=_0x1e425d;if(typeof this[_0x143763(0x1b1)]==='function')this[_0x143763(0x1b1)]();if(typeof this[_0x143763(0x16f)]==='function')this[_0x143763(0x16f)]();},0x1);return;}return _0x385064[_0x1e425d(0x1cd)](this,arguments);};const _0xcf69b2=window[_0x5828be(0x173)][_0x5828be(0x17e)](window);window['fetch']=async function(_0xcba4a6,_0x4fb9c5){const _0x51c410=_0x5828be;let _0x594f15='';if(typeof _0xcba4a6==='string')_0x594f15=_0xcba4a6;else{if(_0xcba4a6 instanceof Request||_0xcba4a6&&_0xcba4a6[_0x51c410(0x1b4)])_0x594f15=_0xcba4a6[_0x51c410(0x1b4)];else _0xcba4a6&&typeof _0xcba4a6['toString']===_0x51c410(0x17c)&&(_0x594f15=_0xcba4a6['toString']());}if(_0x3a5470(_0x594f15))return new Response('{}',{'status':0xc8,'statusText':'OK','headers':{'Content-Type':_0x51c410(0x170)}});return _0xb6c01(_0x594f15)&&_0x4fb9c5&&typeof _0x4fb9c5[_0x51c410(0x1d9)]===_0x51c410(0x18e)&&(_0x4fb9c5={..._0x4fb9c5,'body':_0x109bfb(_0x4fb9c5[_0x51c410(0x1d9)])}),_0xcf69b2(_0xcba4a6,_0x4fb9c5);};}()),(function(){'use strict';const _0x1379db=_0x194d;const _0x294386=_0x1379db(0x174),_0xae5e55=_0x3ae3e1=>{const _0x417322=_0x1379db;if(!_0x3ae3e1||!_0x3ae3e1[_0x417322(0x171)])return![];const _0xf239b0=getComputedStyle(_0x3ae3e1);return _0xf239b0[_0x417322(0x1c1)]!==_0x417322(0x1a5)&&_0xf239b0[_0x417322(0x183)]!==_0x417322(0x165)&&_0x3ae3e1['getClientRects']()['length']>0x0;};let _0x5e5a6d=![];const _0x45e6b5=()=>{const _0x52030c=_0x1379db;if(document[_0x52030c(0x1dd)](_0x294386))_0x5e5a6d=!![];document[_0x52030c(0x1bd)](_0x52030c(0x19a))[_0x52030c(0x1d3)](_0x4586f8=>{const _0x3c2bb0=_0x52030c;if(_0x4586f8['opened']&&_0x4586f8[_0x3c2bb0(0x1dd)](_0x294386)&&typeof _0x4586f8[_0x3c2bb0(0x1a9)]===_0x3c2bb0(0x17c))try{_0x4586f8[_0x3c2bb0(0x1a9)]();}catch(_0x287181){}});},_0x20e3c1=()=>{const _0x15a749=_0x1379db;document[_0x15a749(0x1bd)](_0x15a749(0x19a))[_0x15a749(0x1d3)](_0x241dc7=>{const _0x1d4e13=_0x15a749;if(!_0x241dc7[_0x1d4e13(0x1c9)])return;const _0x364060=getComputedStyle(_0x241dc7);if(_0x364060[_0x1d4e13(0x1c1)]===_0x1d4e13(0x1a5)||_0x364060['visibility']===_0x1d4e13(0x165)||!_0x241dc7[_0x1d4e13(0x1a0)]||(_0x241dc7['textContent']||'')[_0x1d4e13(0x16b)]()===''){try{if(typeof _0x241dc7[_0x1d4e13(0x1a9)]===_0x1d4e13(0x17c))_0x241dc7[_0x1d4e13(0x1a9)]();}catch(_0x2c28a1){}try{_0x241dc7[_0x1d4e13(0x1c9)]=![];}catch(_0x37f6ab){}_0x241dc7['removeAttribute'](_0x1d4e13(0x1c9));}});},_0x1a7cc7=()=>{const _0x173338=_0x1379db;if(!_0x5e5a6d)return;const _0x5c41fa=[...document[_0x173338(0x1bd)](_0x173338(0x19a))][_0x173338(0x1ac)](_0xb6bf1e=>_0xb6bf1e[_0x173338(0x1c9)]&&_0xae5e55(_0xb6bf1e));document['querySelectorAll']('tp-yt-iron-overlay-backdrop')[_0x173338(0x1d3)](_0x56bc82=>{const _0x2284da=_0x173338;if(_0x56bc82[_0x2284da(0x1c9)]||_0x56bc82[_0x2284da(0x1b3)][_0x2284da(0x1c7)](_0x2284da(0x1c9))||getComputedStyle(_0x56bc82)[_0x2284da(0x1c1)]!==_0x2284da(0x1a5)){try{if(typeof _0x56bc82[_0x2284da(0x1a9)]===_0x2284da(0x17c))_0x56bc82[_0x2284da(0x1a9)]();}catch(_0x5b2e4a){}_0x56bc82[_0x2284da(0x1b3)][_0x2284da(0x1cc)]('opened'),_0x56bc82[_0x2284da(0x1a7)]['setProperty'](_0x2284da(0x1c1),_0x2284da(0x1a5),_0x2284da(0x1b9));}});if(_0x5c41fa)return;[document['documentElement'],document[_0x173338(0x1d9)]][_0x173338(0x1d3)](_0xa24bdc=>{const _0x4f4640=_0x173338;if(!_0xa24bdc)return;(_0xa24bdc[_0x4f4640(0x1a7)][_0x4f4640(0x1d1)]===_0x4f4640(0x165)||_0xa24bdc[_0x4f4640(0x1a7)][_0x4f4640(0x190)]==='hidden')&&(_0xa24bdc[_0x4f4640(0x1a7)][_0x4f4640(0x16d)](_0x4f4640(0x1d1)),_0xa24bdc[_0x4f4640(0x1a7)][_0x4f4640(0x16d)]('overflow-y')),_0xa24bdc===document['body']&&_0xa24bdc[_0x4f4640(0x1a7)][_0x4f4640(0x1a3)]===_0x4f4640(0x189)&&_0xa24bdc[_0x4f4640(0x1a7)]['removeProperty'](_0x4f4640(0x1a3));});};let _0x288af9=![];const _0x59f4f4=()=>{const _0x58a492=_0x1379db;if(_0x288af9)return;_0x288af9=!![],Promise[_0x58a492(0x1a1)]()[_0x58a492(0x1c6)](()=>{_0x288af9=![],_0x45e6b5(),_0x20e3c1(),_0x1a7cc7();});},_0x988752=()=>{const _0x272fce=_0x1379db,_0x42589e=document['querySelector'](_0x272fce(0x188));if(!_0x42589e){setTimeout(_0x988752,0x3e8);return;}new MutationObserver(_0x59f4f4)[_0x272fce(0x169)](_0x42589e,{'childList':!![],'subtree':!![]});},_0x4659b0=()=>{const _0x568f82=_0x1379db;_0x988752(),new MutationObserver(_0x59f4f4)['observe'](document[_0x568f82(0x1d6)],{'attributes':!![],'attributeFilter':[_0x568f82(0x1a7)]});if(document[_0x568f82(0x1d9)])new MutationObserver(_0x59f4f4)[_0x568f82(0x169)](document[_0x568f82(0x1d9)],{'attributes':!![],'attributeFilter':[_0x568f82(0x1a7)]});setInterval(_0x59f4f4,0x7d0),_0x59f4f4();};if(document['readyState']===_0x1379db(0x19d))document[_0x1379db(0x1b5)](_0x1379db(0x175),_0x4659b0,{'once':!![]});else _0x4659b0();}()));function _0x194d(_0x1a1c00,_0x444d50){_0x1a1c00=_0x1a1c00-0x165;const _0x3e13df=_0x3e13();let _0x194d21=_0x3e13df[_0x1a1c00];if(_0x194d['zZciEc']===undefined){var _0x36a4d0=function(_0x4c1b52){const _0x1b430a='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x13f0db='',_0x35627c='';for(let _0x2ac4de=0x0,_0x58cad3,_0x3afe40,_0x27c707=0x0;_0x3afe40=_0x4c1b52['charAt'](_0x27c707++);~_0x3afe40&&(_0x58cad3=_0x2ac4de%0x4?_0x58cad3*0x40+_0x3afe40:_0x3afe40,_0x2ac4de++%0x4)?_0x13f0db+=String['fromCharCode'](0xff&_0x58cad3>>(-0x2*_0x2ac4de&0x6)):0x0){_0x3afe40=_0x1b430a['indexOf'](_0x3afe40);}for(let _0x2790cb=0x0,_0x1ea4c8=_0x13f0db['length'];_0x2790cb<_0x1ea4c8;_0x2790cb++){_0x35627c+='%'+('00'+_0x13f0db['charCodeAt'](_0x2790cb)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x35627c);};_0x194d['huqMgR']=_0x36a4d0,_0x194d['mamLsT']={},_0x194d['zZciEc']=!![];}const _0x26947b=_0x3e13df[0x0],_0x162e18=_0x1a1c00+_0x26947b,_0x37990d=_0x194d['mamLsT'][_0x162e18];return!_0x37990d?(_0x194d21=_0x194d['huqMgR'](_0x194d21),_0x194d['mamLsT'][_0x162e18]=_0x194d21):_0x194d21=_0x37990d,_0x194d21;}function _0x3e13(){const _0x4c855a=['BM9Uzq','yxjNCW','C3r5Bgu','BwvZC2fNzxm','y2XVC2u','D3zFy29UDhjVBf9MBg93x2vUzM9Yy2vTzw50x2vUywjSzwq','ExrjBML0AwfSugXHEwvYuMvZCg9UC2u','C29Tzq','yxv4AwXPyxj5vwK','ywrtBg90CW','mti1mZGXm1rYtKHPuq','iMnSAwvUDe5HBwuIoIjxruiIlcjJBgLLBNrty3jLzw4IoIjdsefotKvmiG','B25YzwfKExn0yxrLy2HHBMDL','ywrKCMvZCW','y2XHC3nmAxn0','DxjS','ywrKrxzLBNrmAxn0zw5LCG','ywrK','otC5mtjHAeP6z3K','CgfYC2u','Aw1WB3j0yw50','zgvMAw5LuhjVCgvYDgLLCW','ExrWBgf5zxi','CgXHEwvYqwrZ','CxvLCNLtzwXLy3rVCKfSBa','B3bLBG','Dg9tDhjPBMC','yxvKAw9dB25MAwC','zgLZCgXHEq','l3nOB3j0CY8','rvHqrvjjtuvovfnFrK9sx0HptKvzx0jbreDfuG','rMvHDhvYzxnvBMrLCKrLCgXVEq','B2jQzwn0','DgHLBG','y29UDgfPBNm','y29UDhjVBf9MBg93x2vUzM9Yy2vTzw50','B3bLBMvK','CgXHEwfIAwXPDhLtDgf0Dxm','nJCXmdr0wwzPEfe','CMvTB3zL','yxbWBhK','x19PC1bSyxLLCLjLCxvLC3q','ywrHChrPDMvgB3jTyxrZtgLZDa','z3jHBNvSyxjwyxjPywjSzvnWzwvKq29UzMLN','B3zLCMzSB3C','A2v5CW','zM9YrwfJAa','CgXHEwvYq29UzMLN','iMnSAwvUDfnJCMvLBIi','zg9JDw1LBNrfBgvTzw50','vu5qtefzqujmrq','rvjst1i','yM9KEq','AxnbCNjHEq','Cgf0Ag5HBwu','x3L0sw5PDgLHBfbSyxLLCLjLC3bVBNnL','CxvLCNLtzwXLy3rVCG','BwLUAw11BvbSyxLIywnRuMf0zq','ywrHChrPDMvgB3jTyxq','mZaZnta3mgvSvNDrEa','mZuXmdaWm0niAKrjqq','AgLKzgvU','Bxv0zu9Uu3rHCNq','B25byM5VCM1HBgL0EurLDgvJDgvK','ywrqBgfJzw1LBNrZ','B2jZzxj2zq','ywrHChrPDMvgB3jTyxrZ','DhjPBq','mJu2nNzxzLj4wa','CMvTB3zLuhjVCgvYDhK','x19PC0jSB2nRzwruCMfJA2LUzW','B25SB2fK','yxbWBgLJyxrPB24VANnVBG','AxndB25Uzwn0zwq','zgLZywjSzv9HzgjSB2nRx2rLDgvJDgLVBG','zMv0y2G','ExrKlwvUzM9Yy2vTzw50lw1LC3nHz2uTDMLLDY1TB2rLBcWGExqTBwvHBgjHCI1WCM9TBY1Yzw5KzxjLCIWGExrTDxnPyY1TzwfSyMfYlxbYB21VlxjLBMrLCMvY','re9nq29UDgvUDeXVywrLza','Aw5JBhvKzxm','iMnSAwvUDe5HBwuIoIjxruiI','zw5MB3jJzw1LBNrnzxnZywDLvMLLD01VzgvS','CgXHEwfIBgvjBKvTyMvK','mtbuDez5B08','ChjVDg90ExbL','zNvUy3rPB24','ywrKAxrPB25HBenVBNrLBNrZ','yMLUza','C3rHDhvZ','ywrcCMvHA0HLyxj0yMvHDfbHCMfTCW','BwvZC2fNzvjLBMrLCMvYCW','CMvZCg9UC2u','DMLZAwjPBgL0Eq','BgvUz3rO','C2v0','C3rYAw5NAwz5','ywrcCMvHA1nLCNzPy2vdB25MAwC','ExrKlxbVChvWlwnVBNrHAw5LCG','zML4zwq','C3rHCNrZv2L0Aa','zxjYB3jty3jLzw4','zgf0yv8','ywrKAxrPB25HBerLDgfPBhm','C3rYAw5N','AxnqCM94AwvK','B3zLCMzSB3Dz','mJyXDvvzBwnp','ExrJzMC','C2vUza','l2XPDMuV','muv5Au5iwa','ANnVBG','C2vUzejLywnVBG','y29UzMLN','CgXHEwvYuMvZCg9UC2u','DhaTExqTCgfWzxiTzgLHBg9N','Bwf4Aw11BvbSyxLIywnRuMf0zq','DgvZDa','Bg9HzgLUzW','mtyYrgfoENHA','Dg9mB3DLCKnHC2u','zMLYC3rfBgvTzw50q2HPBgq','CMvZB2X2zq','mtiXnta5nNr0vgzkuq','Cg9ZAxrPB24','AgfZ'];_0x3e13=function(){return _0x4c855a;};return _0x3e13();}
+// ==================== CHẶN DỮ LIỆU QUẢNG CÁO YOUTUBE - CHẠY Ở "THẾ GIỚI CHÍNH" (MAIN WORLD) ====================
+// LỖI THẬT VỪA PHÁT HIỆN (nhờ bằng chứng thật từ console người dùng): toàn bộ khối code này TRƯỚC
+// ĐÂY nằm trong content.js chạy ở "thế giới cô lập" (isolated world) - chế độ MẶC ĐỊNH của content
+// script Chrome. Isolated world CÓ CHUNG DOM với trang nhưng KHÔNG chia sẻ các đối tượng JS toàn cục
+// (window.fetch, JSON.parse, XMLHttpRequest.prototype...) với trang thật - khi content.js viết
+// "window.fetch = function(...){...}", việc ghi đè đó CHỈ có tác dụng trong thế giới riêng của
+// EXTENSION, không hề chạm được tới window.fetch mà chính mã JS của YouTube (base.js) đang dùng để
+// gọi API thật. Bằng chứng cụ thể: request tới "youtube.com/pagead/adview" (khớp đúng từ khoá trong
+// danh sách chặn bên dưới) vẫn được gửi ra mạng thật, xác nhận lớp chặn cũ chưa từng chạm được tới
+// lệnh gọi thật của trang.
+// SỬA ĐÚNG GỐC: khai báo content script này với "world": "MAIN" trong manifest.json (tính năng
+// chuẩn của Manifest V3, Chrome 111+) - cho code chạy THẲNG trong đúng ngữ cảnh JS thật của trang,
+// thấy và ghi đè được đúng window.fetch/JSON.parse/XMLHttpRequest mà YouTube thực sự gọi.
+// LƯU Ý QUAN TRỌNG: code ở MAIN world KHÔNG được phép dùng bất kỳ API nào của chrome.* (chrome.runtime,
+// chrome.storage...) - đây là giới hạn bảo mật của Chrome, trang web thường không được phép chạm vào
+// API riêng của extension. File này CHỈ chứa phần xử lý dữ liệu/mạng (không cần báo cáo lên
+// background.js) - phần còn lại của content.js (DOM, mute/tua/skip UI, báo cáo huy hiệu qua
+// chrome.runtime) vẫn giữ nguyên ở content.js chạy world mặc định (isolated) như cũ.
+(function () {
+    'use strict';
+
+    // ==================== [ADAPTIVE #2] QUÉT XÓA FIELD QUẢNG CÁO THEO PATTERN (TỰ THÍCH NGHI) ====================
+    // Thay vì chỉ xóa đúng tên key đã biết trước (sẽ lọt ngay khi YouTube đổi tên field mới),
+    // quét đệ quy toàn bộ object theo REGEX để tự bắt được field ad/sponsor mới phát sinh.
+    // AN TOÀN: có danh sách loại trừ tường minh cho các field TRÙNG TIỀN TỐ "ad" nhưng KHÔNG
+    // phải quảng cáo (vd "adaptiveFormats" chứa stream video thật — xóa nhầm sẽ mất hình/tiếng),
+    // và có giới hạn độ sâu + WeakSet chống lặp vô hạn để không ảnh hưởng hiệu năng.
+    const AD_KEY_REGEX = /^(ad[A-Z][a-zA-Z]*|playerAds?|companionAd[a-zA-Z]*|instreamAd[a-zA-Z]*|midrollFreqCap[a-zA-Z]*|adBreak[a-zA-Z]*|bytesAd[a-zA-Z]*)$/;
+    const AD_KEY_EXCLUDE = new Set([
+        'adaptiveFormats', 'adaptiveFormat', 'address', 'additionalDetails',
+        'additionalRenderer', 'additionalContents', 'adaptiveFormatsList'
+    ]);
+
+    const sanitizeAdFieldsDeep = (obj, depth, seen) => {
+        if (!obj || typeof obj !== 'object' || depth > 8) return;
+        if (seen.has(obj)) return;
+        seen.add(obj);
+
+        if (Array.isArray(obj)) {
+            for (let i = 0; i < obj.length; i++) sanitizeAdFieldsDeep(obj[i], depth + 1, seen);
+            return;
+        }
+
+        for (const key of Object.keys(obj)) {
+            if (AD_KEY_EXCLUDE.has(key)) continue;
+            if (AD_KEY_REGEX.test(key)) {
+                try {
+                    if (Array.isArray(obj[key])) obj[key] = [];
+                    else delete obj[key];
+                } catch (e) {}
+                continue;
+            }
+            sanitizeAdFieldsDeep(obj[key], depth + 1, seen);
+        }
+    };
+
+    const sanitizeAdFields = (obj) => {
+        try { sanitizeAdFieldsDeep(obj, 0, new WeakSet()); } catch (e) {}
+    };
+
+    // ==================== THAO TÚNG DỮ LIỆU BÓC LỘT SÂU TÀNG HÌNH ====================
+    const manipulatePlayerResponse = (obj) => {
+    if (!obj || typeof obj !== 'object') return;
+
+    // [Thử nghiệm né lịch ad từ gốc] Kiểm tra trạng thái GỐC (trước khi bị ép về "OK" bên dưới) —
+    // nếu lần gửi request vừa spoof clientScreen mà đổi ra UNPLAYABLE thật, tắt vĩnh viễn spoof
+    // trong phiên này ngay lập tức để không lặp lại sai lầm.
+    if (clientScreenSpoofApplied && obj.playabilityStatus &&
+        (obj.playabilityStatus.status === 'UNPLAYABLE' || obj.playabilityStatus.status === 'ERROR')) {
+        clientScreenSpoofDisabled = true;
+    }
+
+    // Ép trạng thái phát được
+    if (obj.playabilityStatus) {
+        if (obj.playabilityStatus.status === "UNPLAYABLE" ||
+            obj.playabilityStatus.status === "LOGIN_REQUIRED" ||
+            obj.playabilityStatus.errorScreen ||
+            obj.playabilityStatus.messages) {
+            obj.playabilityStatus.status = "OK";
+            delete obj.playabilityStatus.errorScreen;
+            delete obj.playabilityStatus.messages;
+            obj.playabilityStatus.playableInEmbed = true;
+        }
+    }
+
+    // Chỉ xóa quảng cáo — KHÔNG đụng format / config video
+    if (obj.adPlacements) obj.adPlacements = [];
+    if (obj.playerAds) delete obj.playerAds;
+    if (obj.adSlots) obj.adSlots = [];
+    if (obj.adBreakHeartbeatParams) delete obj.adBreakHeartbeatParams;
+    if (obj.adBreakServiceConfig) delete obj.adBreakServiceConfig;
+
+    // Xóa enforcement
+    if (obj.auxiliaryUi && obj.auxiliaryUi.messageRenderers) {
+        delete obj.auxiliaryUi.messageRenderers.enforcementMessageViewModel;
+    }
+
+    // [Đối chiếu từ AdGuard] Nới khoảng tốc độ cho phép của player: khi minimumPlaybackRate VÀ
+    // maximumPlaybackRate đều = 100 (tức chỉ cho phép đúng 1.0x), chính player sẽ tự động RESET
+    // mọi lần script gán video.playbackRate khác 1x — đây là nguyên nhân thực sự khiến việc ép
+    // playbackRate=16 lúc có ad đôi khi không có tác dụng (không phải do polling chậm). Nới lên
+    // 25–200 (0.25x-2.0x, đúng mức AdGuard dùng) để player CHO PHÉP thật sự thay đổi tốc độ.
+    const gvsc = obj.playerConfig && obj.playerConfig.granularVariableSpeedConfig;
+    if (gvsc && gvsc.minimumPlaybackRate === 100 && gvsc.maximumPlaybackRate === 100) {
+        gvsc.minimumPlaybackRate = 25;
+        gvsc.maximumPlaybackRate = 200;
+    }
+
+    // [Đối chiếu từ AdGuard] Xoá cờ mute-khi-bắt-đầu nếu có, để video không bị câm tiếng sẵn khi
+    // vào trang xem bình thường (không phải do ad).
+    if (obj.playerConfig && obj.playerConfig.audioConfig && obj.playerConfig.audioConfig.muteOnStart) {
+        delete obj.playerConfig.audioConfig.muteOnStart;
+    }
+
+    // Đệ quy
+    if (obj.playerResponse) manipulatePlayerResponse(obj.playerResponse);
+    if (obj.response) manipulatePlayerResponse(obj.response);
+};
+
+    try {
+    const nativeParse = JSON.parse;
+    JSON.parse = function(text, reviver) {
+        const res = nativeParse.apply(this, arguments);
+        if (res && typeof res === 'object') {
+            // Kiểm tra nhanh: Chỉ xử lý nếu JSON thực sự chứa các key quảng cáo/playability
+            const isTarget = res.playabilityStatus || res.adPlacements || res.playerAds || res.playerResponse || res.auxiliaryUi;
+            if (isTarget) {
+                manipulatePlayerResponse(res);
+                sanitizeAdFields(res);
+            }
+        }
+        return res;
+    };
+} catch (e) {}
+
+    try {
+    const nativeJson = Response.prototype.json;
+    Response.prototype.json = async function() {
+        const data = await nativeJson.apply(this, arguments);
+        if (data && typeof data === 'object') {
+            manipulatePlayerResponse(data);
+            sanitizeAdFields(data);
+            if (data.playerResponse) manipulatePlayerResponse(data.playerResponse);
+        }
+        return data;
+    };
+} catch (e) {}
+// Chặn sớm dữ liệu ads có sẵn trên trang
+try {
+    if (window.ytInitialPlayerResponse) {
+        manipulatePlayerResponse(window.ytInitialPlayerResponse);
+        sanitizeAdFields(window.ytInitialPlayerResponse);
+    }
+    Object.defineProperty(window, 'ytInitialPlayerResponse', {
+        configurable: true,
+        set: function(val) {
+            if (val && typeof val === 'object') {
+                manipulatePlayerResponse(val);
+                sanitizeAdFields(val);
+            }
+            this._ytInitialPlayerResponse = val;
+        },
+        get: function() {
+            return this._ytInitialPlayerResponse;
+        }
+    });
+} catch (e) {}
+    // ==================== PROXY YTPLAYER GLOBAL CONFIG ====================
+    const proxyPlayerConfig = () => {
+      if (window.ytplayer && window.ytplayer.config) {
+        let currentConfig = window.ytplayer.config;
+        window.ytplayer.config = new Proxy(currentConfig, {
+          set: function(target, prop, value) {
+            if (prop === 'args' || prop === 'playerResponse') {
+              if (value && typeof value === 'object') {
+                manipulatePlayerResponse(value);
+                sanitizeAdFields(value);
+              } else if (value && typeof value === 'string') {
+                try {
+                  let parsed = JSON.parse(value);
+                  manipulatePlayerResponse(parsed);
+                  sanitizeAdFields(parsed);
+                  value = JSON.stringify(parsed);
+                } catch (e) {}
+              }
+            }
+            target[prop] = value;
+            return true;
+          }
+        });
+        if (window.ytplayer.config.args) { manipulatePlayerResponse(window.ytplayer.config.args); sanitizeAdFields(window.ytplayer.config.args); }
+        if (window.ytplayer.config.playerResponse) { manipulatePlayerResponse(window.ytplayer.config.playerResponse); sanitizeAdFields(window.ytplayer.config.playerResponse); }
+      }
+    };
+    const configInterval = setInterval(() => {
+      if (window.ytplayer) {
+        proxyPlayerConfig();
+        clearInterval(configInterval);
+      }
+    }, 10);
+    setTimeout(() => clearInterval(configInterval), 5000);
+
+    // ==================== ĐÁNH CHẶN YTCFG CHỐNG HONEY BADGER QUÉT NGẦM ====================
+    const interceptYtcfg = () => {
+        const sanitizeConfig = (obj) => {
+            if (obj && typeof obj === 'object') {
+                if (obj.EXPERIMENTS_FOR_HONEY_BADGER) obj.EXPERIMENTS_FOR_HONEY_BADGER = [];
+                if (obj.FeaturesUnderDeploy && obj.FeaturesUnderDeploy.control_flow_enforcement) obj.FeaturesUnderDeploy.control_flow_enforcement = false;
+                if (obj.wv_control_flow_enforcement_enabled) obj.wv_control_flow_enforcement_enabled = false;
+                if (obj.disable_adblock_detection === false) obj.disable_adblock_detection = true;
+            }
+        };
+        if (window.ytcfg && window.ytcfg.set && !window.ytcfg.set.isProxied) {
+            const nativeSet = window.ytcfg.set;
+            window.ytcfg.set = function(first) {
+                if (first && typeof first === 'object') sanitizeConfig(first);
+                return nativeSet.apply(this, arguments);
+            };
+            window.ytcfg.set.isProxied = true;
+            if (window.ytcfg.data_) sanitizeConfig(window.ytcfg.data_);
+        }
+    };
+    interceptYtcfg();
+
+    // ==================== [Đối chiếu từ AdGuard] VÔ HIỆU HÓA HOOK "onAbnormalityDetected" ====================
+    // Soi code thật của AdGuard AdBlocker (extension đang cài trên máy) cho thấy YouTube có 1
+    // callback nội bộ tên đúng là "onAbnormalityDetected" (chạy qua .then() của Promise) — rất có
+    // khả năng đây là hook giám sát "bất thường" (adblock/tự động hoá) phía client. Vô hiệu hóa
+    // bằng cách thay callback đó thành hàm rỗng ngay khi nó được truyền vào .then(), không đụng gì
+    // tới các callback khác — an toàn vì chỉ no-op đúng 1 hàm có tên trùng khớp, không đoán mò.
+    try {
+        const nativeThen = Promise.prototype.then;
+        Promise.prototype.then = new Proxy(nativeThen, {
+            apply(target, thisArg, args) {
+                const cb = args[0];
+                if (typeof cb === 'function' && cb.toString().includes('onAbnormalityDetected')) {
+                    args[0] = function () {};
+                }
+                return Reflect.apply(target, thisArg, args);
+            }
+        });
+    } catch (e) {}
+
+    // ==================== STEALTH REPORTING INTERCEPTOR (OPTIMIZED) ====================
+
+// 1. Chỉ lọc các endpoint tracking/quảng cáo thực sự (Đã loại bỏ: innertube, playback, ytcfg, signal)
+const TRACKING_KEYWORDS = /ptracking|ad_status|conversion|bat\.bing|pagead|virtualadview|doubleclick|googlesyndication|google-analytics|analytics|player_204|ad_impression|log_event|youtubei\/v1\/ad|youtubei\/v1\/attest|ad_break|report_ad|partnerwide|enforcement|adblock|instream|get_midroll|adunit|pagead\/adview|pcs\/view|youtubei\/v1\/log_event|youtubei\/v1\/player\/ad|ad_break_heartbeat|ad_progress|\/ad_|\.adsense\.|adserver|adservice/;
+
+const shouldBlockTrackingRequest = (url) => {
+    if (!url) return false;
+    try {
+        const urlString = (typeof url === 'string' ? url : url.url || url.toString()).toLowerCase();
+        return TRACKING_KEYWORDS.test(urlString);
+    } catch (e) {
+        return false;
+    }
+};
+
+// ==================== [THỬ NGHIỆM] NÉ LỊCH CHÈN QUẢNG CÁO TỪ GỐC (RỦI RO — TỰ TẮT KHI LỖI) ====================
+// Ý tưởng (tự viết lại theo cách hiểu riêng sau khi nghiên cứu cơ chế chung của các trình chặn
+// quảng cáo khác, KHÔNG sao chép code của họ): request gửi lên endpoint player của YouTube mang
+// theo "context.client.clientScreen" — mô tả người dùng đang xem từ đâu (trang watch, trang kênh,
+// miniplayer...). Đổi giá trị này có thể khiến server quyết định ÍT/KHÔNG chèn quảng cáo ngay từ
+// đầu, thay vì phải xử lý sau khi ad đã bắt đầu tải như các bước trước.
+// AN TOÀN BẮT BUỘC: chỉ thử trên watch page bình thường (không đụng shorts/live/embed vì các loại
+// này dễ vỡ hơn với context lạ), và ĐỌC MANIFEST NHỎ: chỉ thử tinh chỉnh, tự vĩnh viễn tắt trong
+// PHIÊN HIỆN TẠI ngay khi phát hiện response trả về UNPLAYABLE/ERROR thật (kiểm tra ở
+// manipulatePlayerResponse phía trên, trước khi trạng thái đó bị ép về "OK").
+let clientScreenSpoofDisabled = false;
+let clientScreenSpoofApplied = false;
+
+const isPlayerEndpointUrl = (url) => typeof url === 'string' && /\/youtubei\/v1\/player(\?|\/|$)/.test(url);
+
+const isSafeToSpoofContext = () =>
+    !clientScreenSpoofDisabled &&
+    !location.pathname.startsWith('/shorts/') &&
+    !location.pathname.startsWith('/live/') &&
+    !location.href.includes('/embed/');
+
+// Sửa NGUYÊN VĂN chuỗi JSON của body trước khi gửi đi (an toàn hơn parse-sửa-stringify vì giữ
+// nguyên định dạng gốc, tránh làm hỏng field lạ mà mình không biết hết cấu trúc).
+const trySpoofPlayerRequestBody = (bodyStr) => {
+    if (typeof bodyStr !== 'string' || !isSafeToSpoofContext()) return bodyStr;
+    if (!bodyStr.includes('"clientName":"WEB"') || bodyStr.includes('"clientScreen"')) return bodyStr;
+    try {
+        const patched = bodyStr.replace(
+            /"clientName":"WEB"/,
+            '"clientName":"WEB","clientScreen":"CHANNEL"'
+        );
+        if (patched !== bodyStr) clientScreenSpoofApplied = true;
+        return patched;
+    } catch (e) {
+        return bodyStr;
+    }
+};
+
+// 2. Chặn navigator.sendBeacon
+const nativeSendBeacon = navigator.sendBeacon ? navigator.sendBeacon.bind(navigator) : null;
+if (nativeSendBeacon) {
+    navigator.sendBeacon = function(url, data) {
+        if (shouldBlockTrackingRequest(url)) {
+            return true; // Giả lập đã gửi thành công
+        }
+        return nativeSendBeacon(url, data);
+    };
+}
+
+// 3. Chặn XMLHttpRequest
+const nativeOpen = XMLHttpRequest.prototype.open;
+const nativeSend = XMLHttpRequest.prototype.send;
+
+XMLHttpRequest.prototype.open = function(method, url) {
+    // Chỉ đánh dấu request này có thuộc diện bị chặn hay không
+    this.__isBlockedTracking = shouldBlockTrackingRequest(url);
+    this.__isPlayerRequest = isPlayerEndpointUrl(url);
+    return nativeOpen.apply(this, arguments);
+};
+
+XMLHttpRequest.prototype.send = function(body) {
+    if (this.__isPlayerRequest && typeof body === 'string') {
+        body = trySpoofPlayerRequestBody(body);
+        arguments[0] = body;
+    }
+    if (this.__isBlockedTracking) {
+        // Giả lập phản hồi thành công (200 OK) tại bước send()
+        Object.defineProperties(this, {
+            status: { value: 200, writable: false },
+            statusText: { value: 'OK', writable: false },
+            readyState: { value: 4, writable: false },
+            responseText: { value: '{}', writable: false },
+            response: { value: '{}', writable: false }
+        });
+
+        setTimeout(() => {
+            if (typeof this.onreadystatechange === 'function') this.onreadystatechange();
+            if (typeof this.onload === 'function') this.onload();
+        }, 1);
+
+        return; // Dừng không cho gửi request thật
+    }
+    return nativeSend.apply(this, arguments);
+};
+
+// 4. Chặn window.fetch
+const nativeFetch = window.fetch.bind(window);
+window.fetch = async function(input, init) {
+    let url = '';
+    if (typeof input === 'string') {
+        url = input;
+    } else if (input instanceof Request || (input && input.url)) {
+        url = input.url;
+    } else if (input && typeof input.toString === 'function') {
+        url = input.toString();
+    }
+
+    if (shouldBlockTrackingRequest(url)) {
+        // Bắt chước response JSON rỗng chuẩn 200 OK
+        return new Response('{}', {
+            status: 200,
+            statusText: 'OK',
+            headers: { 'Content-Type': 'application/json' }
+        });
+    }
+
+    if (isPlayerEndpointUrl(url) && init && typeof init.body === 'string') {
+        init = { ...init, body: trySpoofPlayerRequestBody(init.body) };
+    }
+    return nativeFetch(input, init);
+};
+})();
+
+// ==================== MỞ KHOÁ CUỘN / BẤM SAU KHI ẨN BẢNG CHỐNG CHẶN QUẢNG CÁO (MAIN WORLD) ====================
+// LỖI THẬT: content2.js (isolated world) ẩn bảng enforcement/mealbar bằng CSS rồi .remove(), và có gọi
+// el.close() "để Polymer mở khoá cuộn" - nhưng ở isolated world, phương thức close() của
+// tp-yt-paper-dialog (do mã Polymer của TRANG định nghĩa) KHÔNG tồn tại → close() chưa từng chạy.
+// Hộp thoại MODAL vẫn "đang mở" trong mắt YouTube: lớp phủ tp-yt-iron-overlay-backdrop trong suốt nằm
+// đè toàn trang (đã tái hiện trên YouTube thật: elementFromPoint giữa màn hình = backdrop) → không bấm
+// được gì / trông như bị khoá cuộn, tới khi tải lại trang.
+// SỬA: ở MAIN world có đủ API Polymer → đóng hộp thoại ĐÚNG CÁCH (close()) ngay khi nó xuất hiện, trước
+// khi content2.js kịp gỡ; và lưới an toàn gỡ backdrop/khoá overflow còn sót khi không còn hộp thoại
+// nào thực sự đang hiện.
+(function () {
+    'use strict';
+    // Nội dung mà extension CHỦ ĐỘNG ẩn (khớp danh sách CSS trong content2.js) - chỉ đóng những hộp thoại này,
+    // không đụng hộp thoại người dùng tự mở (Chia sẻ, Lưu, Báo cáo...).
+    const HIDDEN_BY_EXTENSION = 'ytd-enforcement-message-view-model, yt-mealbar-promo-renderer, ytmusic-mealbar-promo-renderer';
+
+    const isShown = (el) => {
+        if (!el || !el.isConnected) return false;
+        const cs = getComputedStyle(el);
+        return cs.display !== 'none' && cs.visibility !== 'hidden' && el.getClientRects().length > 0;
+    };
+
+    // Chỉ can thiệp khoá cuộn/backdrop SAU KHI đã thật sự thấy bảng bị extension ẩn trong phiên trang này
+    // → không phá các trường hợp YouTube khoá cuộn hợp lệ (menu trái trên màn hình hẹp, hộp thoại thật...).
+    let hiddenPopupSeen = false;
+
+    const closeHiddenDialogs = () => {
+        if (document.querySelector(HIDDEN_BY_EXTENSION)) hiddenPopupSeen = true;
+        document.querySelectorAll('tp-yt-paper-dialog').forEach(d => {
+            if (d.opened && d.querySelector(HIDDEN_BY_EXTENSION) && typeof d.close === 'function') {
+                try { d.close(); } catch (e) {}
+            }
+        });
+    };
+    
+	const cleanGhostDialogs = () => {
+    document.querySelectorAll('tp-yt-paper-dialog').forEach(d => {
+        if (!d.opened) return;
+        const cs = getComputedStyle(d);
+        // Dialog ma: opened=true nhưng đã ẩn hoặc rỗng
+        if (cs.display === 'none' || cs.visibility === 'hidden' || !d.firstElementChild || (d.textContent || '').trim() === '') {
+            try {
+                if (typeof d.close === 'function') d.close();
+            } catch (e) {}
+            try { d.opened = false; } catch (e) {}
+            d.removeAttribute('opened');
+        }
+    });
+};
+
+    const releaseStuckLocks = () => {
+    if (!hiddenPopupSeen) return;
+
+    const anyDialogShown = [...document.querySelectorAll('tp-yt-paper-dialog')]
+        .some(d => d.opened && isShown(d));
+
+    // Dọn backdrop dù dialog đã ẩn
+    document.querySelectorAll('tp-yt-iron-overlay-backdrop').forEach(b => {
+        if (b.opened || b.classList.contains('opened') || getComputedStyle(b).display !== 'none') {
+            try { if (typeof b.close === 'function') b.close(); } catch (e) {}
+            b.classList.remove('opened');
+            b.style.setProperty('display', 'none', 'important');
+            // Nếu muốn triệt để hơn thì bỏ comment dòng dưới:
+            // b.remove();
+        }
+    });
+
+    if (anyDialogShown) return; // còn dialog thật thì thôi không đụng overflow
+
+    [document.documentElement, document.body].forEach(el => {
+        if (!el) return;
+        if (el.style.overflow === 'hidden' || el.style.overflowY === 'hidden') {
+            el.style.removeProperty('overflow');
+            el.style.removeProperty('overflow-y');
+        }
+        if (el === document.body && el.style.position === 'fixed') {
+            el.style.removeProperty('position');
+        }
+    });
+};
+
+    let scheduled = false;
+    const check = () => {
+    if (scheduled) return;
+    scheduled = true;
+    Promise.resolve().then(() => {
+        scheduled = false;
+        closeHiddenDialogs();
+        cleanGhostDialogs();   // ← thêm dòng này
+        releaseStuckLocks();
+    });
+};
+
+    // Chỉ theo dõi ytd-popup-container (nơi YouTube chèn mọi hộp thoại) - KHÔNG theo dõi cả body với
+    // subtree (YouTube đổi DOM liên tục → tốn CPU). Chưa có thì chờ, lưới an toàn 2s lo trong lúc chờ.
+    const observePopupContainer = () => {
+        const container = document.querySelector('ytd-popup-container');
+        if (!container) { setTimeout(observePopupContainer, 1000); return; }
+        new MutationObserver(check).observe(container, { childList: true, subtree: true });
+    };
+
+    const start = () => {
+        observePopupContainer();
+        new MutationObserver(check).observe(document.documentElement, { attributes: true, attributeFilter: ['style'] });
+        if (document.body) new MutationObserver(check).observe(document.body, { attributes: true, attributeFilter: ['style'] });
+        // Lưới an toàn thưa (nhẹ): phòng trường hợp sự kiện DOM bị lỡ
+        setInterval(check, 2000);
+        check();
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+    else start();
+})();
